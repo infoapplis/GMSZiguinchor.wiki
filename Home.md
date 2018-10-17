@@ -27,3 +27,7 @@ L'interface administrateur servira à alimenter l'application mobile. Elle perme
 
 [Design Admin Panel Add News](https://github.com/infoapplis/GMSZiguinchor/blob/master/Design/6%20Design%20Admin%20Panel%20Add%20New.pdf)
 
+## La base de données :
+
+[Lien](https://raw.githubusercontent.com/infoapplis/GMSZiguinchor/master/Database/Database.jpg)
+
